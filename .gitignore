@@ -1,0 +1,3 @@
+node_modules
+generated
+!src/core/asana/data_model/generated

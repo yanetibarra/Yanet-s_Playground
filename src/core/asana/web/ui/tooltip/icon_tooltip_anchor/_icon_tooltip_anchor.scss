@@ -1,0 +1,4 @@
+@use "asana/web/ui/scss/tokens/color/default/color_tokens" as ColorTokens;
+.IconTooltipAnchor-questionMarkCircleIcon {
+  fill: ColorTokens.$icon;
+}
